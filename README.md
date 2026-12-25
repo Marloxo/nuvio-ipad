@@ -14,6 +14,7 @@ flowchart LR
 ## Use
 
 - Weekly: double-click `Nuvio-iPad.command`, or run `./resign.sh`. Betas are included.
+- Desktop shortcut with an icon: run `./make-app.sh` once, and again if you move this folder.
 - Stay on one version: `./resign.sh ipa/<file>.ipa`
 - Needs: Xcode signed in with an Apple ID, `xcodegen`, `jq`, a paired and unlocked iPad.
 
